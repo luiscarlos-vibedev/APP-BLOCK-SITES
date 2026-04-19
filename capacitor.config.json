@@ -1,0 +1,25 @@
+{
+  "appId": "com.meubloqueador.app",
+  "appName": "Meu Bloqueador",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  },
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "Blocker": {
+      "blockedDomains": [
+        "pornhub.com",
+        "xvideos.com",
+        "redtube.com",
+        "facebook.com",
+        "instagram.com",
+        "twitter.com",
+        "tiktok.com"
+      ]
+    }
+  }
+}
